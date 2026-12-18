@@ -186,3 +186,7 @@ The split between definitions (once) and assignments (per wave, captured before 
 ## Author
 
 Paul van Dieen – [hollebollevsan.nl](https://www.hollebollevsan.nl)
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Paul van Dieen.
